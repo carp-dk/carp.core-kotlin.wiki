@@ -1,4 +1,4 @@
-## Studies application service
+## Studies application services
 
 - Protocol manager: `dk.cachet.carp.studies.ProtocolManager`
 - Study manager: `dk.cachet.carp.studies.StudyManager`
