@@ -1,1 +1,1 @@
-TODO: Provide an overview.
+- [Application services and entity objects documentation](https://github.com/cph-cachet/carp.studies.core/wiki/Studies-application-services-and-entity-objects)
