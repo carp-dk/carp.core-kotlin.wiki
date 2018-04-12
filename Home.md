@@ -31,6 +31,8 @@
 
 ## Domain Model
 
+TODO: Include class diagram of domain objects and copy descriptions.
+
 - `Protocol`: defines devices, tasks and triggers which collect data.
 - `Study`: initiates a `Protocol` for multiple participants and takes care of consent.
 
