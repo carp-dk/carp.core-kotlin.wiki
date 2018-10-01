@@ -72,7 +72,7 @@ class Nested(
 
 # UnknownPolymorphicSerializer: (De)serializing unknown types
 
-A core design principle of our architecture is to be extensible. Many of the (domain model) classes contained in this library can be---and are meant to be---extended by external users. The question then arises how we should 'load' such custom classes when they are sent to our infrastructure which is unaware about them.
+A core design principle of our architecture is to be extensible. Many of the (domain model) classes contained in this library can be—and are meant to be—extended by external users. The question then arises how we should 'load' such custom classes when they are sent to our infrastructure which is unaware about them.
 
 To enable this, we rely on **a custom serializer for each of the base classes which are designed for extension**. When encountering unknown types, these serializers extract the _base properties_ they do know about, and 'wrap' the unknown type in a custom type definition deriving from the same base class, thereby providing transparent access to base properties without having to know the concrete type (the type does not need to be 'loaded' at runtime). When serializing unknown types, the original serialized form is output again. Thus, the **'wrapper' is only ever present while the custom domain objects are held in memory on a runtime which does not have the concrete type available**. We envision this will greatly facilitate dealing with (or simply ignoring) such objects, making the codebase more stable and maintainable.
 
