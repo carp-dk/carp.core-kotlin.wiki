@@ -51,7 +51,7 @@ data class StubDeviceDescriptor( override val roleName: String = "Stub device" )
 
 Through the first parameter, the concrete serializer of the extending type can be retrieved, and **the second parameter is the fully qualified name (including the namespace) of the type**. One downside (minor, considering the considerable amount of code reuse this offers) is that types with duplicate names cannot be registered (during serialization, JS only has access to the class name); an error is thrown when trying to do so.
 
-To use this serializer it needs to be specified as the custom serializer wherever polymorph types are expected. [This is in line with the current design proposal of Kotlin 1.3](https://github.com/Kotlin/KEEP/blob/serialization/proposals/extensions/serialization.md#polymorphism), so is unlikely to chance significantly in the future.
+To use this serializer it needs to be specified as the custom serializer wherever polymorph types are expected. [This is in line with the current design proposal of Kotlin 1.3](https://github.com/Kotlin/KEEP/blob/serialization/proposals/extensions/serialization.md#polymorphism), so is unlikely to change significantly in the future.
 
 
 ```
