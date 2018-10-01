@@ -24,7 +24,7 @@ abstract class DeviceDescriptor
 # JavaScript compiler plugin limitations
 
 - Custom serializers are not found by the JavaScript compiler plugin when they are marked as _private_. A not-so-helpful error _"Can't locate default serializer for class ..."_ appears. **We recommend marking custom serializers as _internal_**.
-- The [serializer for classes with named companion objects cannot be found](https://github.com/Kotlin/kotlinx.serialization/issues/226). **We recommend not to name companion objects.** The compiler plugin adds a `serializer()` method to the companion object, and the JavaScript runtime relies on the default name of companion objects (`Companion`).
+- The [serializer for classes with named companion objects cannot be found](https://github.com/Kotlin/kotlinx.serialization/issues/226). **We recommend not to name companion objects.** The compiler plugin adds a `serializer()` method to the companion object, and the JavaScript runtime relies on the default name of companion objects (`Companion`). This is [something I fixed for the JVM runtime](https://github.com/Kotlin/kotlinx.serialization/pull/130), but seems harder to do for the JS runtime.
 
 # Polymorph serialization
 
