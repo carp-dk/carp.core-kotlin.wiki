@@ -2,7 +2,7 @@ This library supports serialization of CARP domain objects, for both the JVM and
 
 Most of this is self-explanatory when looking at the codebase. [`StudyProtocolSnapshot`](https://github.com/cph-cachet/carp.core-kotlin/blob/develop/carp.protocols.core/carp.protocols.core-common/src/main/dk/cachet/carp/protocols/domain/StudyProtocolSnapshot.kt) is a good starting point to see how composite objects with complicated hierarchies of inheriting objects can be serialized (through helper methods `fromJson` and `toJson`). But, what follows are several pointers on how to use this library which are not as well documented in `kotlinx.serialization`, and might be useful **in case you need to understand the codebase, extend on base types, or introduce new ones**.
 
-In addition, documentation is provided on how **polymorph serialization** is enabled on the JavaScript runtime; something which is not supported by default by `kotlinx.serialization`, and our (novel?) approach to **(de)serializing unknown objects** extending from a known base class is explained (`UnknownPolymorphicSerializer`).
+In addition, documentation is provided on how **polymorph serialization** is enabled on the JavaScript runtime; something which is not supported by default by `kotlinx.serialization`, and our (novel?) approach to **(de)serializing unknown objects** extending from a known base class (`UnknownPolymorphicSerializer`).
 
 # Abstract types and inheritance
 
