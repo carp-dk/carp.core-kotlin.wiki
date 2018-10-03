@@ -8,7 +8,7 @@ In addition, documentation is provided on how **polymorph serialization** is ena
 
 **Summary**:
 
-- Apply `@Serializable` to bass classes.
+- Apply `@Serializable` to base classes.
 - Apply `@Transient` to abstract properties in base classes.
 
 To support serializing inheriting types, the `@Serializable` attribute also needs to be applied to base classes. Otherwise, properties defined in the base class (and not overriden in extending classes) won't be serialized. Conversely, properties which are overridden in extending types should have a `@Transient` attribute applied to them in the base class, [otherwise they will appear twice in the serialized output](https://github.com/cph-cachet/carp.core-kotlin/issues/4).
